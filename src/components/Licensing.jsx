@@ -55,7 +55,7 @@ const Licensing = () => {
       title: "MP3 Lease (tagged)",
       price: "$30.00",
       description: "High-Quality tagged MP3 file",
-      deals: "BUY 2 TRACKS, GET 10 FREE!",
+      deals: "BUY 2 TRACKS, GET 1 FREE!",
       popular: false,
       contractDetails: {
         delivery: "High-quality Tagged MP3",
@@ -69,7 +69,7 @@ const Licensing = () => {
       title: "WAV Lease (untagged)",
       price: "$60.00",
       description: "High-Quality tagged MP3 + High-Quality untagged WAV",
-      deals: "BUY 2 TRACKS, GET 10 FREE!",
+      deals: "BUY 2 TRACKS, GET 1 FREE!",
       popular: true,
       contractDetails: {
         delivery: "High-quality WAV and MP3",
@@ -83,7 +83,7 @@ const Licensing = () => {
       title: "Stems Lease",
       price: "$150.00",
       description: "High-Quality WAV, MP3, and Track Stems",
-      deals: "BUY 2 TRACKS, GET 10 FREE!",
+      deals: "BUY 2 TRACKS, GET 1 FREE!",
       popular: false,
       contractDetails: {
         delivery: "High-quality WAV, MP3, and Track Stems",

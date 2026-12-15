@@ -15,7 +15,7 @@ const PromoBanner = () => {
           <div>
             <p className="text-xs font-bold uppercase tracking-tighter">Limited Time Offer</p>
             <p className="text-sm font-medium text-gray-300">
-              Buy 2, Get <span className="text-[#d1704d] font-bold">10 FREE</span> — 10% OFF USE CODE: <span className="text-[#d1704d] font-bold">KING10</span>
+              Buy 2, Get <span className="text-[#d1704d] font-bold">1 FREE</span> — 10% OFF USE CODE: <span className="text-[#d1704d] font-bold">KING10</span>
             </p>
           </div>
         </div>
