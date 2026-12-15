@@ -15,7 +15,7 @@ const PromoBanner = () => {
           <div>
             <p className="text-xs font-bold uppercase tracking-tighter">Limited Time Offer</p>
             <p className="text-sm font-medium text-gray-300">
-              Buy 2, Get <span className="text-[#d1704d] font-bold">1 FREE</span> — 10% OFF USE CODE: <span className="text-[#d1704d] font-bold">KING10</span>
+              Buy 2, Get <span className="text-[#d1704d] font-bold">1 FREE</span> + 10% OFF USE CODE: <span className="text-[#d1704d] font-bold">KING10</span>
             </p>
           </div>
         </div>
@@ -24,7 +24,7 @@ const PromoBanner = () => {
         <div className="flex items-center gap-3 opacity-80 hover:opacity-100 transition-opacity">
           <Search size={18} className="text-gray-400" />
           <p className="text-sm italic">
-            Looking for something specific? Use the <span className="font-bold underline">search bar</span> below.
+            Looking for something specific? Use the <span className="font-bold underline">search bar</span> below. 🔑 If you have a beatstars account, Login Below! ⤵
           </p>
         </div>
 
